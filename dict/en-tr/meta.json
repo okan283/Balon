@@ -1,13 +1,13 @@
 {
- "words": 76902,
- "forms": 88911,
+ "words": 76885,
+ "forms": 89085,
  "shards": 665,
- "built": "2026-12-01",
+ "built": "2027-01-01",
  "sources": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz https://kaikki.org/trwiktionary/raw-wiktextract-data.jsonl.gz",
  "stats": {
   "en_çeviri": 47010,
   "en_kelime": 24116,
-  "trvikisözlük": 58038,
+  "trvikisözlük": 58325,
   "ters_çeviri": 40762
  },
  "license": "Wiktionary / Vikisözlük, CC BY-SA 4.0 (kaikki.org / wiktextract)"
